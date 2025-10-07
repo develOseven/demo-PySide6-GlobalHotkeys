@@ -1,0 +1,4 @@
+[Desktop Entry]
+Name=demo-PySide6-GlobalHotkeys
+Exec=python -m demo-PySide6-GlobalHotkeys
+Type=Application
