@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="132.06522mm"
+   height="132.05794mm"
+   viewBox="0 0 132.06522 132.05794"
+   version="1.1"
+   id="svg1"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1" />
+  <g
+     id="layer1"
+     transform="translate(-7.9673939,-38.971034)">
+    <ellipse
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:4.2795;stroke-linejoin:round;stroke-dasharray:none"
+       id="path1"
+       cx="74"
+       cy="105"
+       rx="63.892857"
+       ry="63.889214" />
+    <path
+       style="font-size:2.79366px;line-height:1.25;font-family:'DejaVu Sans';-inkscape-font-specification:'DejaVu Sans';text-align:justify;stroke-width:2.98887"
+       d="m 40.783932,61.422339 h 11.791977 v 35.726086 h 42.84819 V 61.422339 H 107.21607 V 148.57766 H 95.424099 v -41.5051 h -42.84819 v 41.5051 H 40.783932 Z"
+       id="text1"
+       aria-label="H" />
+  </g>
+</svg>
