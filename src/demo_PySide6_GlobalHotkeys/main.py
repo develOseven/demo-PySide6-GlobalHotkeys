@@ -78,6 +78,7 @@ class MainWindow(QMainWindow):
 def main():
     app = QApplication(sys.argv)
     app.setApplicationName("demo-PySide6-GlobalHotkeys")
+    app.setDesktopFileName("demo-PySide6-GlobalHotkeys")
 
     # Let Ctrl+C in terminal close the application.
     signal.signal(signal.SIGINT, lambda *args: QApplication.quit())
